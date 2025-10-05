@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+
+/* Summary Card */
+
+.summary-card {
+  margin-top: .8rem;
+  margin-right: 2rem;
+  background-color: #3968EC;
+  height: 220px;
+  width: 500px;
+  border-radius: 18px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.summary-card-container {
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  margin: 1em;
+  padding: 1em;
+  color: #fff;
+}
+
+.summary-card-footer {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.income-expense-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem .5rem;
+}
+
+.income-expense-label {
+  /* color: gray; */
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.income-expense-data {
+  font-size: 14px;
+}
+
+.icon {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  margin-right: .5rem;
+}
+
+.expense-icon {
+  background-color: red;
+}
+
+.income-icon {
+  background-color: green;
+}
+
+
+
+.summary-card-footer .username {
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+
+.add-transactions {
+  width: 500px;
+  margin-top: .8rem;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  padding: 1rem;
+  border-radius: 20px;
+
+}
+
+.add-transactions .multi-form-field {
+  display: flex;
+  gap: 12px;
+}
+
+.multi-form-field .form-field {
+  width: 50%;
+}
+
+.add-transactions .form-field {
+  margin-bottom: .3em;
+}
+
+.add-transactions label {
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: .3em;
+}
+
+.button-container {
+  margin-top: .8rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.transaction-card {
+  margin-top: .8rem;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  width: 500px;
+  padding: 0.5rem;
+  border-radius: 10px;
+}
+
+.transaction-card-container {
+  display: flex;
+}
+
+.transaction-icon {
+  background-color: #f2f2f2;
+  border-radius: 10px;
+  padding: .5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+}
